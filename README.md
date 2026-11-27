@@ -7,7 +7,7 @@ Este repositório é o Desafio de Projeto que fecha o Bootcamp [Neo4j Certified 
 - **Nome:** Vitor de Freitas Morais
 - **Certificado:** https://graphacademy.neo4j.com/c/2815b84d-493b-4914-be4a-2819f6593b39
 
-## Como Foi a Jornada (opcional)
+## Como Foi a Jornada
 
 A preparação combinou as trilhas do Bootcamp da DIO com prática direta nos cursos da GraphAcademy e no Neo4j AuraDB, focando em modelagem de grafos e escrita de consultas em Cypher.
 
